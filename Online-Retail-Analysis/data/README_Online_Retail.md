@@ -80,7 +80,6 @@ Online-Retail-Analysis/
 └── requirements.txt
 ```
 
-Add your completed notebook, exported report, and chart images to the folders shown above.
 
 ## Limitations & Notes
 
@@ -100,7 +99,7 @@ The results provide a starting point for further work in customer segmentation, 
 
 ## Author
 
-Add your name and portfolio links here.
+Bouchra Mahmoudi 
 
 ---
 
